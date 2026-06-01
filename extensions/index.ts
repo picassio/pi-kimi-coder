@@ -344,7 +344,7 @@ export default function (pi: ExtensionAPI) {
 
   pi.registerProvider(PROVIDER_NAME, {
     baseUrl: BASE_URL,
-    apiKey: "KIMI_CODER_API_KEY",
+    apiKey: "$KIMI_CODER_API_KEY",
     api: "openai-completions",
 
     // Required: Kimi Coding API checks User-Agent to verify it's a coding agent
